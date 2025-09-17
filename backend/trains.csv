@@ -1,0 +1,21 @@
+TrainID,TrainName,Priority,MaxSpeed_kmph,Route,Stops
+T1200,Deccan Express,Medium,60,"SC,MJF",SC|dep=06:26;MJF|arr=06:36
+T1201,Janmabhoomi Express,High,80,"SC,MJF,BG,ZN,KZJ","SC|dep=08:34;MJF|arr=08:40,dep=08:42;BG|arr=09:12,dep=09:14;ZN|arr=09:41,dep=09:43;KZJ|arr=10:16"
+T1202,Deccan Express,Medium,60,"ZN,KZJ",ZN|dep=07:48;KZJ|arr=08:30
+T1203,Gowthami Intercity,High,90,"BG,ZN",BG|dep=06:24;ZN|arr=06:49
+T1204,Palnadu Superfast,Low,55,"BG,ZN,KZJ","BG|dep=08:21;ZN|arr=09:01,dep=09:03;KZJ|arr=09:49"
+T1205,Palnadu Superfast,Medium,60,"BG,ZN",BG|dep=09:38;ZN|arr=10:14
+T1206,Secunderabad MEMU,Medium,60,"SC,MJF,BG,ZN,KZJ","SC|dep=06:53;MJF|arr=07:03,dep=07:05;BG|arr=07:44,dep=07:46;ZN|arr=08:24,dep=08:26;KZJ|arr=09:09"
+T1207,Gowthami Intercity,Medium,60,"SC,MJF,BG","SC|dep=07:09;MJF|arr=07:19,dep=07:21;BG|arr=08:01"
+T1208,Manjeera Express,Medium,60,"MJF,BG,ZN,KZJ","MJF|dep=07:20;BG|arr=07:59,dep=08:01;ZN|arr=08:38,dep=08:40;KZJ|arr=09:21"
+T1209,Gowthami Intercity,Low,55,"MJF,BG,ZN,KZJ","MJF|dep=09:46;BG|arr=10:29,dep=10:31;ZN|arr=11:11,dep=11:13;KZJ|arr=11:57"
+T1210,Secunderabad MEMU,High,90,"BG,ZN",BG|dep=06:56;ZN|arr=07:20
+T1211,Manjeera Express,Medium,60,"ZN,KZJ",ZN|dep=08:54;KZJ|arr=09:36
+T1212,Kazipet Intercity,Medium,70,"SC,MJF,BG,ZN,KZJ","SC|dep=09:04;MJF|arr=09:11,dep=09:13;BG|arr=09:47,dep=09:49;ZN|arr=10:22,dep=10:24;KZJ|arr=11:00"
+T1213,Deccan Express,Medium,70,"BG,ZN",BG|dep=09:44;ZN|arr=10:17
+T1214,Kakatiya Express,Medium,70,"BG,ZN",BG|dep=07:35;ZN|arr=08:06
+T1215,Telangana Passenger,Medium,70,"SC,MJF,BG,ZN","SC|dep=06:14;MJF|arr=06:21,dep=06:23;BG|arr=06:57,dep=06:59;ZN|arr=07:30"
+T1216,Janmabhoomi Express,Low,55,"SC,MJF,BG,ZN,KZJ","SC|dep=06:42;MJF|arr=06:51,dep=06:53;BG|arr=07:36,dep=07:38;ZN|arr=08:19,dep=08:21;KZJ|arr=09:06"
+T1217,Kazipet Intercity,Medium,70,"MJF,BG,ZN,KZJ","MJF|dep=08:46;BG|arr=09:19,dep=09:21;ZN|arr=09:53,dep=09:55;KZJ|arr=10:32"
+T1218,Jangaon Passenger,High,80,"ZN,KZJ",ZN|dep=08:21;KZJ|arr=08:52
+T1219,MMTS Feeder,High,80,"MJF,BG",MJF|dep=06:08;BG|arr=06:37

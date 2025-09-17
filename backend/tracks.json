@@ -1,0 +1,65 @@
+{
+  "section_name": "Secunderabad\u2013Kazipet (Telangana) \u2013 Simplified Prototype",
+  "stations": [
+    {
+      "code": "SC",
+      "name": "Secunderabad Jn",
+      "platforms": 10
+    },
+    {
+      "code": "MJF",
+      "name": "Malkajgiri",
+      "platforms": 2
+    },
+    {
+      "code": "BG",
+      "name": "Bhongir",
+      "platforms": 3
+    },
+    {
+      "code": "ZN",
+      "name": "Jangaon",
+      "platforms": 3
+    },
+    {
+      "code": "KZJ",
+      "name": "Kazipet Jn",
+      "platforms": 5
+    }
+  ],
+  "edges": [
+    {
+      "u": "SC",
+      "v": "MJF",
+      "distance_km": 7,
+      "blocks": 2
+    },
+    {
+      "u": "MJF",
+      "v": "BG",
+      "distance_km": 37,
+      "blocks": 4
+    },
+    {
+      "u": "BG",
+      "v": "ZN",
+      "distance_km": 35,
+      "blocks": 4
+    },
+    {
+      "u": "ZN",
+      "v": "KZJ",
+      "distance_km": 40,
+      "blocks": 4
+    }
+  ],
+  "rules": {
+    "minHeadwaySec": 180,
+    "defaultDwellSec": {
+      "small": 120,
+      "major": 180
+    },
+    "line_type": "double-track (simplified)",
+    "note": "Blocks approximate signalling sections; use for conflict checks."
+  }
+}

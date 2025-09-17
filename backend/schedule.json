@@ -1,0 +1,414 @@
+{
+  "T1219": [
+    {
+      "station": "MJF",
+      "arrival": null,
+      "departure": "06:08",
+      "action": "Depart"
+    },
+    {
+      "station": "BG",
+      "arrival": "06:36",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1203": [
+    {
+      "station": "BG",
+      "arrival": null,
+      "departure": "06:24",
+      "action": "Depart"
+    },
+    {
+      "station": "ZN",
+      "arrival": "06:47",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1210": [
+    {
+      "station": "BG",
+      "arrival": null,
+      "departure": "06:56",
+      "action": "Depart"
+    },
+    {
+      "station": "ZN",
+      "arrival": "07:19",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1218": [
+    {
+      "station": "ZN",
+      "arrival": null,
+      "departure": "08:21",
+      "action": "Depart"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "08:51",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1201": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "08:34",
+      "action": "Depart"
+    },
+    {
+      "station": "MJF",
+      "arrival": "08:39",
+      "departure": "08:41",
+      "action": "Proceed"
+    },
+    {
+      "station": "BG",
+      "arrival": "09:09",
+      "departure": "09:11",
+      "action": "Proceed"
+    },
+    {
+      "station": "ZN",
+      "arrival": "09:37",
+      "departure": "09:39",
+      "action": "Proceed"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "10:09",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1215": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "06:14",
+      "action": "Hold 148 min (headway) behind T1201"
+    },
+    {
+      "station": "MJF",
+      "arrival": "08:48",
+      "departure": "08:50",
+      "action": "Hold 22 min (headway) behind T1201"
+    },
+    {
+      "station": "BG",
+      "arrival": "09:44",
+      "departure": "09:46",
+      "action": "Proceed"
+    },
+    {
+      "station": "ZN",
+      "arrival": "10:16",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1200": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "06:26",
+      "action": "Hold 145 min (headway) behind T1215"
+    },
+    {
+      "station": "MJF",
+      "arrival": "08:58",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1206": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "06:53",
+      "action": "Hold 128 min (headway) behind T1200"
+    },
+    {
+      "station": "MJF",
+      "arrival": "09:08",
+      "departure": "09:10",
+      "action": "Hold 36 min (headway) behind T1215"
+    },
+    {
+      "station": "BG",
+      "arrival": "10:24",
+      "departure": "10:26",
+      "action": "Proceed"
+    },
+    {
+      "station": "ZN",
+      "arrival": "11:01",
+      "departure": "11:03",
+      "action": "Proceed"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "11:43",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1207": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "07:09",
+      "action": "Hold 122 min (headway) behind T1206"
+    },
+    {
+      "station": "MJF",
+      "arrival": "09:18",
+      "departure": "09:20",
+      "action": "Hold 66 min (headway) behind T1206"
+    },
+    {
+      "station": "BG",
+      "arrival": "11:04",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1208": [
+    {
+      "station": "MJF",
+      "arrival": null,
+      "departure": "07:20",
+      "action": "Hold 227 min (headway) behind T1207"
+    },
+    {
+      "station": "BG",
+      "arrival": "11:44",
+      "departure": "11:46",
+      "action": "Proceed"
+    },
+    {
+      "station": "ZN",
+      "arrival": "12:21",
+      "departure": "12:23",
+      "action": "Proceed"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "13:03",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1214": [
+    {
+      "station": "BG",
+      "arrival": null,
+      "departure": "07:35",
+      "action": "Hold 289 min (headway) behind T1208"
+    },
+    {
+      "station": "ZN",
+      "arrival": "12:54",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1202": [
+    {
+      "station": "ZN",
+      "arrival": null,
+      "departure": "07:48",
+      "action": "Hold 318 min (headway) behind T1208"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "13:46",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1217": [
+    {
+      "station": "MJF",
+      "arrival": null,
+      "departure": "08:46",
+      "action": "Hold 181 min (headway) behind T1208"
+    },
+    {
+      "station": "BG",
+      "arrival": "12:18",
+      "departure": "12:20",
+      "action": "Hold 36 min (headway) behind T1214"
+    },
+    {
+      "station": "ZN",
+      "arrival": "13:27",
+      "departure": "13:29",
+      "action": "Hold 20 min (headway) behind T1202"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "14:23",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1211": [
+    {
+      "station": "ZN",
+      "arrival": null,
+      "departure": "08:54",
+      "action": "Hold 332 min (headway) behind T1217"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "15:06",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1212": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "09:04",
+      "action": "Hold 17 min (headway) behind T1207"
+    },
+    {
+      "station": "MJF",
+      "arrival": "09:27",
+      "departure": "09:29",
+      "action": "Hold 172 min (headway) behind T1217"
+    },
+    {
+      "station": "BG",
+      "arrival": "12:53",
+      "departure": "12:55",
+      "action": "Hold 35 min (headway) behind T1217"
+    },
+    {
+      "station": "ZN",
+      "arrival": "14:00",
+      "departure": "14:02",
+      "action": "Hold 67 min (headway) behind T1211"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "15:43",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1205": [
+    {
+      "station": "BG",
+      "arrival": null,
+      "departure": "09:38",
+      "action": "Hold 265 min (headway) behind T1212"
+    },
+    {
+      "station": "ZN",
+      "arrival": "14:38",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1213": [
+    {
+      "station": "BG",
+      "arrival": null,
+      "departure": "09:44",
+      "action": "Hold 297 min (headway) behind T1205"
+    },
+    {
+      "station": "ZN",
+      "arrival": "15:11",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1216": [
+    {
+      "station": "SC",
+      "arrival": null,
+      "departure": "06:42",
+      "action": "Hold 168 min (headway) behind T1212"
+    },
+    {
+      "station": "MJF",
+      "arrival": "09:38",
+      "departure": "09:40",
+      "action": "Hold 196 min (headway) behind T1212"
+    },
+    {
+      "station": "BG",
+      "arrival": "13:37",
+      "departure": "13:39",
+      "action": "Hold 95 min (headway) behind T1213"
+    },
+    {
+      "station": "ZN",
+      "arrival": "15:52",
+      "departure": "15:54",
+      "action": "Proceed"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "16:38",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1204": [
+    {
+      "station": "BG",
+      "arrival": null,
+      "departure": "08:21",
+      "action": "Hold 454 min (headway) behind T1216"
+    },
+    {
+      "station": "ZN",
+      "arrival": "16:33",
+      "departure": "16:35",
+      "action": "Hold 5 min (headway) behind T1216"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "17:24",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ],
+  "T1209": [
+    {
+      "station": "MJF",
+      "arrival": null,
+      "departure": "09:46",
+      "action": "Hold 234 min (headway) behind T1216"
+    },
+    {
+      "station": "BG",
+      "arrival": "14:20",
+      "departure": "14:22",
+      "action": "Hold 134 min (headway) behind T1204"
+    },
+    {
+      "station": "ZN",
+      "arrival": "17:14",
+      "departure": "17:16",
+      "action": "Hold 11 min (headway) behind T1204"
+    },
+    {
+      "station": "KZJ",
+      "arrival": "18:11",
+      "departure": null,
+      "action": "Arrive (final)"
+    }
+  ]
+}
